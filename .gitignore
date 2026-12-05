@@ -1,7 +1,5 @@
 .venv/
 dev/
-models/*.onnx
-models/*.data
 cache/
 output/
 tmp/
