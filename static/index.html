@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BassLab</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Flush Top Bar -->
+    <header class="topbar">
+      <div class="brand">
+        <button id="btnToggleSidebar" class="btn-sidebar-toggle" title="Hide or show import sidebar" aria-expanded="true">
+          <svg viewBox="0 0 18 18" width="16" height="16" fill="none" aria-hidden="true">
+            <rect x="1.5" y="2.5" width="15" height="13" rx="2" stroke="currentColor" stroke-width="1.4"/>
+            <line x1="6.5" y1="2.5" x2="6.5" y2="15.5" stroke="currentColor" stroke-width="1.4"/>
+          </svg>
+        </button>
+        <svg class="brand-mark" viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true">
+          <rect x="2" y="12" width="4" height="10" rx="1" fill="#4da6ff"/>
+          <rect x="10" y="5" width="4" height="17" rx="1" fill="#eae7df"/>
+          <rect x="18" y="9" width="4" height="13" rx="1" fill="#e08a4b"/>
+        </svg>
+        <h1>BassLab</h1>
+      </div>
+      <div class="topbar-meta">
+        <span id="hwBadge" class="hw-status"><span class="led-dot"></span><span>Detecting hardware</span></span>
+        <button id="btnUpdateYtdlp" class="btn btn-secondary btn-sm" title="Update yt-dlp independently for URL downloads">Update yt-dlp</button>
+        <button id="btnShutdown" class="btn btn-shutdown btn-sm" title="Stop the local BassLab server">Shut down</button>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <!-- Docked Left Rail: Input + Library -->
+      <aside class="sidebar">
+        <div class="sidebar-inner">
+        <section class="rail-section">
+          <div class="tabs" role="tablist">
+            <button class="tab active" data-tab="url" role="tab" aria-selected="true">From URL</button>
+            <button class="tab" data-tab="file" role="tab" aria-selected="false">Local file</button>
+          </div>
+
+          <div id="tabFile" class="tab-pane">
+            <div id="dropZone" class="drop-zone" tabindex="0">
+              <div class="drop-title">Drop an audio or video file</div>
+              <div class="drop-sub">MP3, WAV, FLAC, M4A, OGG, OPUS, MP4, MKV, MOV, WebM</div>
+              <button id="btnBrowse" type="button" class="btn btn-secondary btn-sm">Choose file</button>
+              <input id="fileInput" type="file" accept="audio/*,video/*,.mp3,.wav,.flac,.m4a,.aac,.ogg,.opus,.mp4,.mkv,.mov,.webm" hidden>
+            </div>
+            <div id="selectedFileBox" class="selected-file hidden">
+              <span id="selectedFileName" class="truncate"></span>
+              <button id="btnClearFile" type="button" class="icon-btn" title="Remove file">&times;</button>
+            </div>
+          </div>
+
+          <div id="tabUrl" class="tab-pane active">
+            <label class="field-label" for="urlInput">Audio or video link</label>
+            <input id="urlInput" type="url" class="text-input" placeholder="Paste a YouTube, SoundCloud, or direct link">
+            <div class="field-hint">Downloads the audio stream locally with yt-dlp. Non-DRM public links only.</div>
+          </div>
+
+          <div class="form-row">
+            <label class="field-label" for="presetSelect">Quality</label>
+            <select id="presetSelect" class="select-input"></select>
+            <div id="presetDesc" class="field-hint"></div>
+          </div>
+
+          <div class="form-row">
+            <label class="field-label" for="deviceSelect">Device</label>
+            <select id="deviceSelect" class="select-input"></select>
+          </div>
+
+          <div id="estimateBox" class="estimate-row">
+            <div class="estimate-top">
+              <span class="estimate-label">Estimated time</span>
+              <span id="estimateVal" class="estimate-val tabular">—</span>
+            </div>
+            <div id="estimateNote" class="estimate-note"></div>
+          </div>
+
+          <div class="action-row">
+            <button id="btnStart" class="btn btn-primary" disabled>Separate</button>
+            <button id="btnCancel" class="btn btn-danger hidden">Cancel</button>
+          </div>
+        </section>
+
+        <!-- Library -->
+        <section class="rail-section library-section">
+          <div class="section-head">
+            <h2>Library</h2>
+            <div class="library-actions">
+              <span id="cacheSize" class="muted-sm tabular">0 MB</span>
+              <button id="btnClearCache" class="btn-link" title="Delete all cached songs">Clear</button>
+            </div>
+          </div>
+          <div id="songList" class="song-list">
+            <div class="empty-hint">Separated songs stay cached here for instant reopening.</div>
+          </div>
+        </section>
+        </div>
+      </aside>
+
+      <!-- Docked Main Workbench -->
+      <main class="studio">
+        <!-- Processing Strip -->
+        <section id="progressPanel" class="progress-strip hidden">
+          <div class="progress-top">
+            <div class="progress-titles">
+              <div id="jobTitle" class="job-title">Separating...</div>
+              <div id="jobDetail" class="job-detail">Preparing...</div>
+            </div>
+            <div class="progress-stats tabular">
+              <span id="jobPercent" class="pct-readout">0%</span>
+              <span id="jobTiming" class="muted-sm">0.0s</span>
+            </div>
+          </div>
+          <div class="progress-track">
+            <div id="progressBar" class="progress-fill" style="width: 0%"></div>
+          </div>
+          <div class="progress-meta">
+            <span id="jobModel" class="meta-item"></span>
+            <span id="jobProvider" class="meta-item"></span>
+            <span id="jobChunks" class="meta-item"></span>
+          </div>
+          <div id="jobWarnings" class="notice notice-warn hidden"></div>
+          <div id="jobError" class="notice notice-error hidden"></div>
+        </section>
+
+        <!-- Empty Workbench -->
+        <section id="emptyState" class="empty-studio">
+          <div class="empty-inner">
+            <h2>Select a song to practice with</h2>
+            <p>Drop an audio or video file in the left panel—or paste a link—to split it into synchronized Bass, Drums, and Everything Else tracks right on this machine.</p>
+            <div class="empty-points">
+              <div><strong>Bass &amp; drums first</strong><span>Tuned for clean bass removal and low-bleed backing tracks.</span></div>
+              <div><strong>Practice tools built in</strong><span>Loop sections, slow down with pitch lock, transpose by semitones, and lock in with a beat-synced metronome.</span></div>
+              <div><strong>Offline &amp; lossless</strong><span>Cached locally as FLAC; export WAV, FLAC, or a ZIP of all stems.</span></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Active Multitrack Workbench -->
+        <section id="mixerView" class="mixer-view hidden">
+          <!-- Song Header & Quick Practice Switches -->
+          <div class="song-bar">
+            <div class="song-bar-top">
+              <div class="song-title-wrap">
+                <h2 id="activeSongTitle" class="truncate">Song Title</h2>
+                <div id="activeSongMeta" class="song-meta"></div>
+              </div>
+              <div class="theory-readouts">
+                <div class="theory-unit" title="Detected tempo (updates live with Speed)">
+                  <span class="theory-val tabular" id="liveBpm">—</span>
+                  <span class="theory-unit-label">BPM</span>
+                  <button id="btnBpmHalf" class="tiny-btn" title="Halve BPM grid">&frac12;&times;</button>
+                  <button id="btnBpmDouble" class="tiny-btn" title="Double BPM grid">2&times;</button>
+                </div>
+                <div class="theory-unit" title="Detected scale (transposes live with Pitch and unlocked Speed)">
+                  <span class="theory-val" id="liveScale">—</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="quick-presets" role="group" aria-label="Practice presets">
+              <button class="pill active" data-mix="original">Original</button>
+              <button class="pill" data-mix="no-bass">No bass</button>
+              <button class="pill" data-mix="no-drums">No drums</button>
+              <button class="pill" data-mix="no-rhythm">No bass &amp; drums</button>
+              <button class="pill" data-mix="iso-bass">Solo bass</button>
+              <button class="pill" data-mix="iso-drums">Solo drums</button>
+            </div>
+          </div>
+
+          <!-- Unified 3-Lane Multitrack Stage -->
+          <div class="multitrack-stage">
+            <div class="track-row" data-stem="bass">
+              <div class="track-controls">
+                <div class="track-head">
+                  <span class="stem-swatch swatch-bass"></span>
+                  <span class="stem-name">Bass</span>
+                  <div class="track-btns">
+                    <button class="mini-btn btn-mute" title="Mute Bass (1)">M</button>
+                    <button class="mini-btn btn-solo" title="Solo Bass (Shift+1)">S</button>
+                    <button class="mini-btn btn-stem-export" title="Export Bass stem">&#8681;</button>
+                  </div>
+                </div>
+                <div class="slider-wrap">
+                  <input type="range" class="vol-slider" min="0" max="1.5" step="0.01" value="1">
+                  <span class="vol-val tabular">100%</span>
+                </div>
+              </div>
+              <div class="waveform-wrap">
+                <canvas class="waveform-canvas" data-stem="bass"></canvas>
+              </div>
+            </div>
+
+            <div class="track-row" data-stem="drums">
+              <div class="track-controls">
+                <div class="track-head">
+                  <span class="stem-swatch swatch-drums"></span>
+                  <span class="stem-name">Drums</span>
+                  <div class="track-btns">
+                    <button class="mini-btn btn-mute" title="Mute Drums (2)">M</button>
+                    <button class="mini-btn btn-solo" title="Solo Drums (Shift+2)">S</button>
+                    <button class="mini-btn btn-stem-export" title="Export Drums stem">&#8681;</button>
+                  </div>
+                </div>
+                <div class="slider-wrap">
+                  <input type="range" class="vol-slider" min="0" max="1.5" step="0.01" value="1">
+                  <span class="vol-val tabular">100%</span>
+                </div>
+              </div>
+              <div class="waveform-wrap">
+                <canvas class="waveform-canvas" data-stem="drums"></canvas>
+              </div>
+            </div>
+
+            <div class="track-row" data-stem="other">
+              <div class="track-controls">
+                <div class="track-head">
+                  <span class="stem-swatch swatch-other"></span>
+                  <span class="stem-name">Everything else</span>
+                  <div class="track-btns">
+                    <button class="mini-btn btn-mute" title="Mute Everything else (3)">M</button>
+                    <button class="mini-btn btn-solo" title="Solo Everything else (Shift+3)">S</button>
+                    <button class="mini-btn btn-stem-export" title="Export Everything else stem">&#8681;</button>
+                  </div>
+                </div>
+                <div class="slider-wrap">
+                  <input type="range" class="vol-slider" min="0" max="1.5" step="0.01" value="1">
+                  <span class="vol-val tabular">100%</span>
+                </div>
+              </div>
+              <div class="waveform-wrap">
+                <canvas class="waveform-canvas" data-stem="other"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <!-- Docked Bottom Console: Transport, Speed/Pitch, Metronome, Export -->
+          <div class="console-deck">
+            <div class="deck-row">
+              <div class="deck-group">
+                <button id="btnPlay" class="btn btn-primary btn-play" title="Play / Pause (Space)">&#9654; Play</button>
+                <button id="btnStop" class="btn btn-secondary" title="Stop">&#9632;</button>
+                <div class="time-display mono">
+                  <span id="curTime">0:00.0</span>
+                  <span class="time-sep">/</span>
+                  <span id="totTime">0:00.0</span>
+                </div>
+              </div>
+
+              <div class="deck-group">
+                <span class="deck-label">Loop</span>
+                <button id="btnLoopA" class="btn btn-secondary btn-sm" title="Set loop start ([)">A</button>
+                <button id="btnLoopB" class="btn btn-secondary btn-sm" title="Set loop end (])">B</button>
+                <button id="btnLoopToggle" class="btn btn-secondary btn-sm" title="Toggle A-B loop (L)">Off</button>
+                <button id="btnLoopClear" class="btn btn-ghost btn-xs" title="Clear A-B loop">&times;</button>
+              </div>
+
+              <div class="deck-group">
+                <label class="inline-ctrl" title="Master output volume">
+                  <span class="deck-label">Master</span>
+                  <input id="masterSlider" type="range" min="0" max="1.2" step="0.01" value="1.0">
+                  <span id="masterVal" class="tabular readout">100%</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="deck-split">
+              <div class="deck-compartment deck-pitch-speed">
+                <div class="deck-group">
+                  <label class="inline-ctrl" title="Playback speed">
+                    <span class="deck-label">Speed</span>
+                    <input id="speedSlider" type="range" min="0.5" max="1.5" step="0.05" value="1.0">
+                    <span id="speedVal" class="tabular readout">1.00&times;</span>
+                  </label>
+                  <label class="check-ctrl" title="Keep original pitch when changing speed (does not affect deliberate pitch shift)">
+                    <input id="preservePitchCheck" type="checkbox" checked>
+                    <span>Lock pitch</span>
+                  </label>
+                </div>
+
+                <div class="deck-group">
+                  <span class="deck-label">Pitch</span>
+                  <button id="btnPitchDown" class="mini-btn" title="Lower pitch by 1 semitone">&minus;</button>
+                  <input id="pitchSlider" type="range" min="-12" max="12" step="1" value="0" style="width:92px">
+                  <button id="btnPitchUp" class="mini-btn" title="Raise pitch by 1 semitone">+</button>
+                  <button id="btnPitchReset" class="pitch-readout tabular" title="Reset pitch to 0 semitones">0 st</button>
+                </div>
+              </div>
+
+              <div class="deck-compartment deck-metronome">
+                <div class="deck-group">
+                  <span class="deck-label">Metronome</span>
+                  <button id="btnMetroToggle" class="btn btn-secondary btn-sm" title="Toggle metronome (K)">Off</button>
+                  <label class="inline-ctrl" title="Metronome volume">
+                    <span class="deck-label">Vol</span>
+                    <input id="metroVolSlider" type="range" min="0" max="1" step="0.01" value="0.65" style="width:84px">
+                    <span id="metroVolVal" class="tabular readout">65%</span>
+                  </label>
+                </div>
+                <div class="deck-group">
+                  <label class="inline-ctrl">
+                    <span class="deck-label">Sound</span>
+                    <select id="metroSound" class="select-input select-sm" title="Metronome sound">
+                      <option value="beep" selected>Beep</option>
+                      <option value="click">Click</option>
+                      <option value="woodblock">Woodblock</option>
+                      <option value="hihat">Hi-Hat</option>
+                    </select>
+                  </label>
+                  <label class="inline-ctrl">
+                    <span class="deck-label">Subdivision</span>
+                    <select id="metroSubdiv" class="select-input select-sm" title="Metronome subdivision">
+                      <option value="1">1/4</option>
+                      <option value="2">1/8</option>
+                      <option value="3">1/8T</option>
+                      <option value="4">1/16</option>
+                    </select>
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <div class="deck-row deck-row-export">
+              <div class="deck-group">
+                <span class="deck-label">Export</span>
+                <select id="exportFormat" class="select-input select-sm">
+                  <option value="flac" selected>FLAC (24-bit)</option>
+                  <option value="wav">WAV (32-bit float)</option>
+                </select>
+                <button class="btn btn-secondary btn-sm" data-export="current">Current mix</button>
+                <button class="btn btn-secondary btn-sm" data-export="no-bass">No bass</button>
+                <button class="btn btn-secondary btn-sm" data-export="no-drums">No drums</button>
+                <button class="btn btn-secondary btn-sm" data-export="no-rhythm">No bass &amp; drums</button>
+                <button class="btn btn-primary btn-sm" data-export="zip">All stems (ZIP)</button>
+              </div>
+              <div class="shortcuts-inline">
+                <kbd>Space</kbd> Play &nbsp; <kbd>&larr;</kbd><kbd>&rarr;</kbd> &plusmn;5s &nbsp;
+                <kbd>[</kbd><kbd>]</kbd> Loop &nbsp; <kbd>K</kbd> Metronome &nbsp; <kbd>1</kbd><kbd>2</kbd><kbd>3</kbd> Mute
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status"></div>
+  <script type="module" src="/static/app.js"></script>
+</body>
+</html>

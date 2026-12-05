@@ -1,0 +1,82 @@
+{
+  "pipeline_version": "1.0",
+  "models": {
+    "scnet_int8": {
+      "id": "scnet_int8",
+      "name": "SCNet (INT8)",
+      "kind": "scnet",
+      "file": "scnet_int8.onnx",
+      "url": "https://huggingface.co/audiojs/scnet/resolve/main/scnet.int8.onnx",
+      "sha256": "98228931494151762a1c4ab1ec7899a894b1f81fd4a509921a9d2f9bacc50845",
+      "size_bytes": 12900277,
+      "sample_rate": 44100,
+      "chunk_samples": 485100,
+      "n_fft": 4096,
+      "hop_length": 1024,
+      "stems": ["drums", "bass", "other", "vocals"],
+      "dml_compatible": true,
+      "required_for": ["fast"],
+      "license": "MIT (starrytong/SCNet; ONNX export by audiojs)"
+    },
+    "bs_roformer_sw_fp16": {
+      "id": "bs_roformer_sw_fp16",
+      "name": "BS-RoFormer SW (6-stem, FP16)",
+      "kind": "roformer",
+      "file": "bs_roformer_sw_6stem_fp16.onnx",
+      "url": "https://huggingface.co/elicwhite/bs-roformer-sw-6stem-onnx/resolve/main/bs_roformer_sw_6stem_fp16.onnx",
+      "sha256": "d3d2bac77a7023282cb5f35a5807179e34076b60589867b572275f1a8ec36444",
+      "size_bytes": 352778874,
+      "sample_rate": 44100,
+      "chunk_samples": 176400,
+      "n_fft": 2048,
+      "hop_length": 512,
+      "stems": ["bass", "drums", "other", "vocals", "guitar", "piano"],
+      "dml_compatible": true,
+      "required_for": ["high", "max"],
+      "license": "MIT (architecture/export); pretrained weights rehosted without explicit license"
+    },
+    "htdemucs_ft_bass_fp16": {
+      "id": "htdemucs_ft_bass_fp16",
+      "name": "HTDemucs FT Bass (FP16)",
+      "kind": "demucs",
+      "file": "htdemucs_ft_bass_fp16.onnx",
+      "url": "https://huggingface.co/StemSplitio/htdemucs-ft-onnx/resolve/main/htdemucs_ft_bass_fp16weights.onnx",
+      "sha256": "b533037176b14b2df31c92a5d5b3d5660d0811b9b360d3db761964768b079961",
+      "size_bytes": 165612636,
+      "sample_rate": 44100,
+      "chunk_samples": 343980,
+      "stems": ["drums", "bass", "other", "vocals"],
+      "specialist_stem": "bass",
+      "dml_compatible": false,
+      "required_for": ["max"],
+      "license": "MIT (facebookresearch/demucs; ONNX export by StemSplit)"
+    }
+  },
+  "presets": {
+    "fast": {
+      "label": "Fast",
+      "description": "Quick separation for fast practice sessions.",
+      "passes": [
+        {"model": "scnet_int8", "overlap": 2, "tta": false, "weights": {"bass": 1.0, "drums": 1.0}}
+      ],
+      "residual_other": true
+    },
+    "high": {
+      "label": "High Quality",
+      "description": "Clean bass and drum isolation for everyday practice.",
+      "passes": [
+        {"model": "bs_roformer_sw_fp16", "overlap": 2, "tta": false, "weights": {"bass": 1.0, "drums": 1.0}}
+      ],
+      "residual_other": true
+    },
+    "max": {
+      "label": "Maximum Quality",
+      "description": "Multi-pass separation for the cleanest bass isolation and lowest bleed.",
+      "passes": [
+        {"model": "bs_roformer_sw_fp16", "overlap": 2, "tta": false, "weights": {"bass": 0.75, "drums": 1.0}},
+        {"model": "htdemucs_ft_bass_fp16", "overlap": 2, "tta": false, "weights": {"bass": 0.25}}
+      ],
+      "residual_other": true
+    }
+  }
+}

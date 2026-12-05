@@ -1,0 +1,1247 @@
+{
+  "scnet_int8_ov2": {
+    "bass_sdr_med": 9.512399258850614,
+    "drums_sdr_med": 8.167975643961789,
+    "nobass_sdr_med": 15.771968118854605,
+    "bass_bleed_db_med": -18.113990233653535,
+    "nodrums_sdr_med": 13.617378002611916,
+    "rest_sdr_med": 11.063212770313143,
+    "avg_sec_per_seg": 5.797642512500033,
+    "rtf": 0.1932547504166678,
+    "peak_rss_mb": 1193.31640625,
+    "providers": [
+      "DirectML"
+    ],
+    "tracks": [
+      {
+        "track": "Al James - Schoolboy Facination",
+        "bass_sdr": 11.219446183651732,
+        "drums_sdr": 6.846552287196806,
+        "nobass_sdr": 16.880493034413657,
+        "bass_bleed_db": -20.506952724599664,
+        "nodrums_sdr": 15.034100508969265,
+        "rest_sdr": 12.590425558762828,
+        "elapsed": 7.326754200000323,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "AM Contra - Heart Peripheral",
+        "bass_sdr": 0.9189546222026277,
+        "drums_sdr": 10.240459005367768,
+        "nobass_sdr": 8.242908697620198,
+        "bass_bleed_db": -15.721027742707406,
+        "nodrums_sdr": 10.339037606033619,
+        "rest_sdr": 4.0583247801061155,
+        "elapsed": 5.540520900000047,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "Ben Carrigan - We'll Talk About It All Tonight",
+        "bass_sdr": 11.894774770041241,
+        "drums_sdr": 9.750709045304536,
+        "nobass_sdr": 15.21255815135169,
+        "bass_bleed_db": -24.615163912681318,
+        "nodrums_sdr": 12.778273957390645,
+        "rest_sdr": 9.019061174016446,
+        "elapsed": 5.802361200000178,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "Bobby Nobody - Stitch Up",
+        "bass_sdr": 10.981879536788782,
+        "drums_sdr": 8.059657644190532,
+        "nobass_sdr": 13.498245080153504,
+        "bass_bleed_db": -24.055143626101856,
+        "nodrums_sdr": 17.778072994103848,
+        "rest_sdr": 11.35109733686006,
+        "elapsed": 5.523122899999635,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "Carlos Gonzalez - A Place For Us",
+        "bass_sdr": 9.803724255696176,
+        "drums_sdr": 9.614833655120554,
+        "nobass_sdr": 19.53238800942446,
+        "bass_bleed_db": -22.968591977722763,
+        "nodrums_sdr": 14.456482047833187,
+        "rest_sdr": 14.933846219481062,
+        "elapsed": 5.677864799999952,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "Lyndsey Ollard - Catching Up",
+        "bass_sdr": 9.221074262005052,
+        "drums_sdr": 8.209212745787859,
+        "nobass_sdr": 20.773118125119648,
+        "bass_bleed_db": -12.178546490097844,
+        "nodrums_sdr": 14.678688649609647,
+        "rest_sdr": 14.715420889468888,
+        "elapsed": 5.521129700000074,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "PR - Oh No",
+        "bass_sdr": 1.1682775432292578,
+        "drums_sdr": 8.12673854213572,
+        "nobass_sdr": 5.671183808786585,
+        "bass_bleed_db": -1.8190726555237924,
+        "nodrums_sdr": 5.168425501537085,
+        "rest_sdr": -0.8373755298163317,
+        "elapsed": 5.4922725000001265,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "Timboz - Pony",
+        "bass_sdr": 4.027280892720801,
+        "drums_sdr": 5.720027680422513,
+        "nobass_sdr": 16.33137808635752,
+        "bass_bleed_db": -8.428944198542865,
+        "nodrums_sdr": 11.867563954566513,
+        "rest_sdr": 10.775328203766229,
+        "elapsed": 5.497113899999931,
+        "providers": [
+          "DirectML"
+        ]
+      }
+    ]
+  },
+  "scnet_int8_ov4": {
+    "bass_sdr_med": 9.621518170441504,
+    "drums_sdr_med": 8.293494246749662,
+    "nobass_sdr_med": 15.747173595106188,
+    "bass_bleed_db_med": -17.937127134518136,
+    "nodrums_sdr_med": 13.690238224435404,
+    "rest_sdr_med": 11.10268436255436,
+    "avg_sec_per_seg": 8.237768300000027,
+    "rtf": 0.2745922766666676,
+    "peak_rss_mb": 1197.19140625,
+    "providers": [
+      "DirectML"
+    ],
+    "tracks": [
+      {
+        "track": "Al James - Schoolboy Facination",
+        "bass_sdr": 11.261943026271592,
+        "drums_sdr": 6.8469764764685,
+        "nobass_sdr": 16.922989876292583,
+        "bass_bleed_db": -20.41323097450517,
+        "nodrums_sdr": 15.03452469764812,
+        "rest_sdr": 12.595092992631987,
+        "elapsed": 8.26317539999991,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "AM Contra - Heart Peripheral",
+        "bass_sdr": 1.0095665402470264,
+        "drums_sdr": 10.30854686568289,
+        "nobass_sdr": 8.333520615963554,
+        "bass_bleed_db": -15.461023294531106,
+        "nodrums_sdr": 10.407125466691692,
+        "rest_sdr": 4.148574669111402,
+        "elapsed": 8.22547940000004,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "Ben Carrigan - We'll Talk About It All Tonight",
+        "bass_sdr": 11.866979557293767,
+        "drums_sdr": 9.817774030655388,
+        "nobass_sdr": 15.184762940307888,
+        "bass_bleed_db": -24.52954932416857,
+        "nodrums_sdr": 12.84533894374287,
+        "rest_sdr": 9.005572198223664,
+        "elapsed": 8.237182699999721,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "Bobby Nobody - Stitch Up",
+        "bass_sdr": 11.042938511774667,
+        "drums_sdr": 8.152727447310902,
+        "nobass_sdr": 13.55930405353153,
+        "bass_bleed_db": -24.268100653093803,
+        "nodrums_sdr": 17.87114279905206,
+        "rest_sdr": 11.410946686460022,
+        "elapsed": 8.264450099999976,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "Carlos Gonzalez - A Place For Us",
+        "bass_sdr": 9.879133354323113,
+        "drums_sdr": 9.693489111031203,
+        "nobass_sdr": 19.60779710765956,
+        "bass_bleed_db": -23.008476846578883,
+        "nodrums_sdr": 14.53513750512794,
+        "rest_sdr": 14.989069195923232,
+        "elapsed": 8.173252000000048,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "Lyndsey Ollard - Catching Up",
+        "bass_sdr": 9.363902986559898,
+        "drums_sdr": 8.434261046188421,
+        "nobass_sdr": 20.91594685479793,
+        "bass_bleed_db": -12.627431172054068,
+        "nodrums_sdr": 14.903736949598494,
+        "rest_sdr": 15.23591988610777,
+        "elapsed": 8.191411200000402,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "PR - Oh No",
+        "bass_sdr": 1.3000241267285553,
+        "drums_sdr": 8.106118085322644,
+        "nobass_sdr": 5.802930391948037,
+        "bass_bleed_db": -1.9525961488188883,
+        "nodrums_sdr": 5.147805044578192,
+        "rest_sdr": -0.5982935686103484,
+        "elapsed": 8.260943400000087,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "Timboz - Pony",
+        "bass_sdr": 4.005487056102544,
+        "drums_sdr": 5.7337268721598,
+        "nobass_sdr": 16.30958424990449,
+        "bass_bleed_db": -8.499212226708933,
+        "nodrums_sdr": 11.881263146309882,
+        "rest_sdr": 10.7944220386487,
+        "elapsed": 8.286252200000035,
+        "providers": [
+          "DirectML"
+        ]
+      }
+    ]
+  },
+  "bsr_fp16_ov2_resid": {
+    "bass_sdr_med": 10.452773325542843,
+    "drums_sdr_med": 9.645245699992225,
+    "nobass_sdr_med": 16.591386305512376,
+    "bass_bleed_db_med": -21.200052592208074,
+    "nodrums_sdr_med": 14.553205955979323,
+    "rest_sdr_med": 12.080945602408885,
+    "avg_sec_per_seg": 11.310339225000064,
+    "rtf": 0.3770113075000021,
+    "peak_rss_mb": 1505.0859375,
+    "providers": [
+      "DirectML"
+    ],
+    "tracks": [
+      {
+        "track": "Al James - Schoolboy Facination",
+        "bass_sdr": 12.977048037154992,
+        "drums_sdr": 8.570964132824226,
+        "nobass_sdr": 18.638094887784312,
+        "bass_bleed_db": -22.85486704245365,
+        "nodrums_sdr": 16.758512356698162,
+        "rest_sdr": 14.19734053967612,
+        "elapsed": 11.68019379999987,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "AM Contra - Heart Peripheral",
+        "bass_sdr": -0.262912044201627,
+        "drums_sdr": 12.019419172000498,
+        "nobass_sdr": 7.061042031002971,
+        "bass_bleed_db": -21.47435525310863,
+        "nodrums_sdr": 12.11799777334485,
+        "rest_sdr": 3.478787195865931,
+        "elapsed": 11.077095699999973,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "Ben Carrigan - We'll Talk About It All Tonight",
+        "bass_sdr": 13.492420316041834,
+        "drums_sdr": 11.123258394001612,
+        "nobass_sdr": 16.810203696602205,
+        "bass_bleed_db": -26.095145288664597,
+        "nodrums_sdr": 14.150823307908613,
+        "rest_sdr": 10.54516834800583,
+        "elapsed": 11.281680300000062,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "Bobby Nobody - Stitch Up",
+        "bass_sdr": 12.88638265767722,
+        "drums_sdr": 9.176551190502648,
+        "nobass_sdr": 15.402748200831518,
+        "bass_bleed_db": -24.55621723019616,
+        "nodrums_sdr": 18.894966542105543,
+        "rest_sdr": 13.032347258510427,
+        "elapsed": 11.314802599999894,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "Carlos Gonzalez - A Place For Us",
+        "bass_sdr": 9.914745813435843,
+        "drums_sdr": 10.113940209481802,
+        "nobass_sdr": 19.64340956597576,
+        "bass_bleed_db": -20.92574993130752,
+        "nodrums_sdr": 14.955588604050034,
+        "rest_sdr": 15.733079242064079,
+        "elapsed": 11.243398099999922,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "Lyndsey Ollard - Catching Up",
+        "bass_sdr": 10.990800837649841,
+        "drums_sdr": 12.028675647262418,
+        "nobass_sdr": 22.542844699437477,
+        "bass_bleed_db": -12.495137838070827,
+        "nodrums_sdr": 18.4981515487083,
+        "rest_sdr": 17.784538978292098,
+        "elapsed": 11.255690800000139,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "PR - Oh No",
+        "bass_sdr": 5.064435911198712,
+        "drums_sdr": 8.434778351641862,
+        "nobass_sdr": 9.56734217608089,
+        "bass_bleed_db": -9.844638498258748,
+        "nodrums_sdr": 5.4764653108199735,
+        "rest_sdr": 3.2086413866607186,
+        "elapsed": 11.37705750000032,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "Timboz - Pony",
+        "bass_sdr": 4.068471719274169,
+        "drums_sdr": 6.1347136600453265,
+        "nobass_sdr": 16.372568914422548,
+        "bass_bleed_db": -7.625594624065679,
+        "nodrums_sdr": 12.282249933573954,
+        "rest_sdr": 11.129543946307345,
+        "elapsed": 11.252795000000333,
+        "providers": [
+          "DirectML"
+        ]
+      }
+    ]
+  },
+  "bsr_fp16_ov2_direct": {
+    "bass_sdr_med": 10.452773325542843,
+    "drums_sdr_med": 9.645245699992225,
+    "nobass_sdr_med": 16.591386305512376,
+    "bass_bleed_db_med": -21.200052592208074,
+    "nodrums_sdr_med": 14.553205955979323,
+    "rest_sdr_med": 12.041338653763678,
+    "avg_sec_per_seg": 11.284583787500083,
+    "rtf": 0.3761527929166694,
+    "peak_rss_mb": 1574.515625,
+    "providers": [
+      "DirectML"
+    ],
+    "tracks": [
+      {
+        "track": "Al James - Schoolboy Facination",
+        "bass_sdr": 12.977048037154992,
+        "drums_sdr": 8.570964132824226,
+        "nobass_sdr": 18.638094887784312,
+        "bass_bleed_db": -22.85486704245365,
+        "nodrums_sdr": 16.758512356698162,
+        "rest_sdr": 14.04412011231062,
+        "elapsed": 11.415697900000396,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "AM Contra - Heart Peripheral",
+        "bass_sdr": -0.262912044201627,
+        "drums_sdr": 12.019419172000498,
+        "nobass_sdr": 7.061042031002971,
+        "bass_bleed_db": -21.47435525310863,
+        "nodrums_sdr": 12.11799777334485,
+        "rest_sdr": 3.4535371860531745,
+        "elapsed": 11.32475710000017,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "Ben Carrigan - We'll Talk About It All Tonight",
+        "bass_sdr": 13.492420316041834,
+        "drums_sdr": 11.123258394001612,
+        "nobass_sdr": 16.810203696602205,
+        "bass_bleed_db": -26.095145288664597,
+        "nodrums_sdr": 14.150823307908613,
+        "rest_sdr": 10.429831742406355,
+        "elapsed": 11.507752800000162,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "Bobby Nobody - Stitch Up",
+        "bass_sdr": 12.88638265767722,
+        "drums_sdr": 9.176551190502648,
+        "nobass_sdr": 15.402748200831518,
+        "bass_bleed_db": -24.55621723019616,
+        "nodrums_sdr": 18.894966542105543,
+        "rest_sdr": 12.999525638814706,
+        "elapsed": 11.181795800000145,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "Carlos Gonzalez - A Place For Us",
+        "bass_sdr": 9.914745813435843,
+        "drums_sdr": 10.113940209481802,
+        "nobass_sdr": 19.64340956597576,
+        "bass_bleed_db": -20.92574993130752,
+        "nodrums_sdr": 14.955588604050034,
+        "rest_sdr": 15.68635976168634,
+        "elapsed": 11.298159099999793,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "Lyndsey Ollard - Catching Up",
+        "bass_sdr": 10.990800837649841,
+        "drums_sdr": 12.028675647262418,
+        "nobass_sdr": 22.542844699437477,
+        "bass_bleed_db": -12.495137838070827,
+        "nodrums_sdr": 18.4981515487083,
+        "rest_sdr": 17.854675129383928,
+        "elapsed": 11.291751499999918,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "PR - Oh No",
+        "bass_sdr": 5.064435911198712,
+        "drums_sdr": 8.434778351641862,
+        "nobass_sdr": 9.56734217608089,
+        "bass_bleed_db": -9.844638498258748,
+        "nodrums_sdr": 5.4764653108199735,
+        "rest_sdr": 2.7357883762254964,
+        "elapsed": 11.221813999999995,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "Timboz - Pony",
+        "bass_sdr": 4.068471719274169,
+        "drums_sdr": 6.1347136600453265,
+        "nobass_sdr": 16.372568914422548,
+        "bass_bleed_db": -7.625594624065679,
+        "nodrums_sdr": 12.282249933573954,
+        "rest_sdr": 11.083151668712649,
+        "elapsed": 11.03494210000008,
+        "providers": [
+          "DirectML"
+        ]
+      }
+    ]
+  },
+  "bsr_fp16_ov4": {
+    "bass_sdr_med": 10.513764232626853,
+    "drums_sdr_med": 9.713313846878664,
+    "nobass_sdr_med": 16.7153802759549,
+    "bass_bleed_db_med": -20.434131182105038,
+    "nodrums_sdr_med": 14.592543334045104,
+    "rest_sdr_med": 12.187138048132752,
+    "avg_sec_per_seg": 19.780569100000037,
+    "rtf": 0.6593523033333345,
+    "peak_rss_mb": 1238.109375,
+    "providers": [
+      "DirectML"
+    ],
+    "tracks": [
+      {
+        "track": "Al James - Schoolboy Facination",
+        "bass_sdr": 13.027251340168773,
+        "drums_sdr": 8.610993397928517,
+        "nobass_sdr": 18.688298187821374,
+        "bass_bleed_db": -22.731585499160808,
+        "nodrums_sdr": 16.798541621759682,
+        "rest_sdr": 14.247947795137666,
+        "elapsed": 19.70110760000034,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "AM Contra - Heart Peripheral",
+        "bass_sdr": -0.19090149467500786,
+        "drums_sdr": 12.090106375309198,
+        "nobass_sdr": 7.133052580809319,
+        "bass_bleed_db": -19.823158541042392,
+        "nodrums_sdr": 12.18868497745266,
+        "rest_sdr": 3.5295177352280294,
+        "elapsed": 19.808953599999768,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "Ben Carrigan - We'll Talk About It All Tonight",
+        "bass_sdr": 13.594335484443294,
+        "drums_sdr": 11.170014158059452,
+        "nobass_sdr": 16.912118863537426,
+        "bass_bleed_db": -26.15938008094398,
+        "nodrums_sdr": 14.197579071185286,
+        "rest_sdr": 10.616134322632615,
+        "elapsed": 19.680069999999887,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "Bobby Nobody - Stitch Up",
+        "bass_sdr": 13.045351298751235,
+        "drums_sdr": 9.280768491385068,
+        "nobass_sdr": 15.56171684219172,
+        "bass_bleed_db": -24.732299810022425,
+        "nodrums_sdr": 18.99918384357613,
+        "rest_sdr": 13.169935683316789,
+        "elapsed": 19.756077900000037,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "Carlos Gonzalez - A Place For Us",
+        "bass_sdr": 9.892353427845606,
+        "drums_sdr": 10.145859202372261,
+        "nobass_sdr": 19.62101717790621,
+        "bass_bleed_db": -21.045103823167683,
+        "nodrums_sdr": 14.987507596904923,
+        "rest_sdr": 15.797916107231813,
+        "elapsed": 19.755509900000106,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "Lyndsey Ollard - Catching Up",
+        "bass_sdr": 11.1351750374081,
+        "drums_sdr": 12.07743854018531,
+        "nobass_sdr": 22.68721890749275,
+        "bass_bleed_db": -12.497207064709649,
+        "nodrums_sdr": 18.546914443992684,
+        "rest_sdr": 17.87678140627079,
+        "elapsed": 19.871138500000143,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "PR - Oh No",
+        "bass_sdr": 5.480857319419744,
+        "drums_sdr": 8.469356899286943,
+        "nobass_sdr": 9.983763583958465,
+        "bass_bleed_db": -10.24358310438852,
+        "nodrums_sdr": 5.511043858469224,
+        "rest_sdr": 3.580098026334717,
+        "elapsed": 19.81384960000014,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "Timboz - Pony",
+        "bass_sdr": 4.21454449398471,
+        "drums_sdr": 6.230349263547861,
+        "nobass_sdr": 16.51864168837237,
+        "bass_bleed_db": -7.573645416101317,
+        "nodrums_sdr": 12.37788553779003,
+        "rest_sdr": 11.204340412948717,
+        "elapsed": 19.85784569999987,
+        "providers": [
+          "DirectML"
+        ]
+      }
+    ]
+  },
+  "bsr_fp16_ov4_tta": {
+    "bass_sdr_med": 10.56019302877215,
+    "drums_sdr_med": 9.719504044368712,
+    "nobass_sdr_med": 16.75821240613655,
+    "bass_bleed_db_med": -20.4472469831029,
+    "nodrums_sdr_med": 14.59769406897204,
+    "rest_sdr_med": 12.21815406685426,
+    "avg_sec_per_seg": 37.42003454999997,
+    "rtf": 1.247334484999999,
+    "peak_rss_mb": 1239.83984375,
+    "providers": [
+      "DirectML"
+    ],
+    "tracks": [
+      {
+        "track": "Al James - Schoolboy Facination",
+        "bass_sdr": 13.061351239291925,
+        "drums_sdr": 8.701456379610534,
+        "nobass_sdr": 18.72239808936721,
+        "bass_bleed_db": -22.72695468882128,
+        "nodrums_sdr": 16.889004602509022,
+        "rest_sdr": 14.323123241565067,
+        "elapsed": 36.73180390000016,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "AM Contra - Heart Peripheral",
+        "bass_sdr": -0.20493373189026132,
+        "drums_sdr": 12.080970015233524,
+        "nobass_sdr": 7.1190203434844985,
+        "bass_bleed_db": -19.906853687931957,
+        "nodrums_sdr": 12.179548616027137,
+        "rest_sdr": 3.5223586271059237,
+        "elapsed": 38.16279829999985,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "Ben Carrigan - We'll Talk About It All Tonight",
+        "bass_sdr": 13.68380353340476,
+        "drums_sdr": 11.171912910039083,
+        "nobass_sdr": 17.001586913688946,
+        "bass_bleed_db": -26.20237224469367,
+        "nodrums_sdr": 14.199477823352664,
+        "rest_sdr": 10.646139628657878,
+        "elapsed": 37.50060519999988,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "Bobby Nobody - Stitch Up",
+        "bass_sdr": 13.133587035217868,
+        "drums_sdr": 9.284746166312125,
+        "nobass_sdr": 15.649952577933009,
+        "bass_bleed_db": -24.910756569876604,
+        "nodrums_sdr": 19.00316151893884,
+        "rest_sdr": 13.233080512859189,
+        "elapsed": 37.738921799999844,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "Carlos Gonzalez - A Place For Us",
+        "bass_sdr": 9.916545356732815,
+        "drums_sdr": 10.1542619224253,
+        "nobass_sdr": 19.64520910697148,
+        "bass_bleed_db": -20.987640278273844,
+        "nodrums_sdr": 14.995910314591413,
+        "rest_sdr": 15.803525372622715,
+        "elapsed": 37.41676610000013,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "Lyndsey Ollard - Catching Up",
+        "bass_sdr": 11.203840700811487,
+        "drums_sdr": 12.051000329101731,
+        "nobass_sdr": 22.755884564881313,
+        "bass_bleed_db": -12.558125551814214,
+        "nodrums_sdr": 18.520476231130335,
+        "rest_sdr": 17.839464863727912,
+        "elapsed": 37.15454099999988,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "PR - Oh No",
+        "bass_sdr": 5.236063948228656,
+        "drums_sdr": 8.41766516968044,
+        "nobass_sdr": 9.738970213858794,
+        "bass_bleed_db": -9.280348405834834,
+        "nodrums_sdr": 5.459352128979303,
+        "rest_sdr": 3.495277681843529,
+        "elapsed": 37.186325600000146,
+        "providers": [
+          "DirectML"
+        ]
+      },
+      {
+        "track": "Timboz - Pony",
+        "bass_sdr": 4.210740702478199,
+        "drums_sdr": 6.232839917197765,
+        "nobass_sdr": 16.514837898584155,
+        "bass_bleed_db": -7.579614350861666,
+        "nodrums_sdr": 12.38037619001772,
+        "rest_sdr": 11.20322762084933,
+        "elapsed": 37.468514499999856,
+        "providers": [
+          "DirectML"
+        ]
+      }
+    ]
+  },
+  "htdemucs_ft_bass_drums": {
+    "bass_sdr_med": 8.88794069187098,
+    "drums_sdr_med": 8.081304161949458,
+    "nobass_sdr_med": 15.999896448958374,
+    "bass_bleed_db_med": -18.052662652809502,
+    "nodrums_sdr_med": 13.158894070051872,
+    "rest_sdr_med": 11.070285883205894,
+    "avg_sec_per_seg": 32.63539142500002,
+    "rtf": 1.087846380833334,
+    "peak_rss_mb": 1384.62890625,
+    "providers": [
+      "CPU",
+      "CPU"
+    ],
+    "tracks": [
+      {
+        "track": "Al James - Schoolboy Facination",
+        "bass_sdr": 11.946178518663062,
+        "drums_sdr": 6.966767828769641,
+        "nobass_sdr": 17.60722536876747,
+        "bass_bleed_db": -23.27233109547903,
+        "nodrums_sdr": 15.154316051759064,
+        "rest_sdr": 12.660523891511994,
+        "elapsed": 31.915278200000103,
+        "providers": [
+          "CPU",
+          "CPU"
+        ]
+      },
+      {
+        "track": "AM Contra - Heart Peripheral",
+        "bass_sdr": -0.02265222445499168,
+        "drums_sdr": 9.089643319082775,
+        "nobass_sdr": 7.301301851173964,
+        "bass_bleed_db": -12.195656974735122,
+        "nodrums_sdr": 9.188221919208237,
+        "rest_sdr": 3.7781486715209285,
+        "elapsed": 31.671774299999925,
+        "providers": [
+          "CPU",
+          "CPU"
+        ]
+      },
+      {
+        "track": "Ben Carrigan - We'll Talk About It All Tonight",
+        "bass_sdr": 13.788191467131005,
+        "drums_sdr": 9.936866093811084,
+        "nobass_sdr": 17.105974848604088,
+        "bass_bleed_db": -30.135532125825925,
+        "nodrums_sdr": 12.964431007035786,
+        "rest_sdr": 9.472090666471265,
+        "elapsed": 33.29498450000028,
+        "providers": [
+          "CPU",
+          "CPU"
+        ]
+      },
+      {
+        "track": "Bobby Nobody - Stitch Up",
+        "bass_sdr": 11.909276923208287,
+        "drums_sdr": 7.396955817622192,
+        "nobass_sdr": 14.42564246577293,
+        "bass_bleed_db": -28.25085550412428,
+        "nodrums_sdr": 17.11537117035539,
+        "rest_sdr": 11.687215436760663,
+        "elapsed": 33.024797000000035,
+        "providers": [
+          "CPU",
+          "CPU"
+        ]
+      },
+      {
+        "track": "Carlos Gonzalez - A Place For Us",
+        "bass_sdr": 8.616186066538823,
+        "drums_sdr": 8.511708737894141,
+        "nobass_sdr": 18.344849815952887,
+        "bass_bleed_db": -19.36452060591802,
+        "nodrums_sdr": 13.353357133067956,
+        "rest_sdr": 13.581279941409665,
+        "elapsed": 31.10853109999971,
+        "providers": [
+          "CPU",
+          "CPU"
+        ]
+      },
+      {
+        "track": "Lyndsey Ollard - Catching Up",
+        "bass_sdr": 9.159695317203138,
+        "drums_sdr": 10.228736433050777,
+        "nobass_sdr": 20.71173918096935,
+        "bass_bleed_db": -16.74080469970098,
+        "nodrums_sdr": 16.698212336082253,
+        "rest_sdr": 16.571454276420525,
+        "elapsed": 33.46639809999988,
+        "providers": [
+          "CPU",
+          "CPU"
+        ]
+      },
+      {
+        "track": "PR - Oh No",
+        "bass_sdr": 1.1506253956905959,
+        "drums_sdr": 7.650899586004773,
+        "nobass_sdr": 5.653531661117262,
+        "bass_bleed_db": -2.197934610618938,
+        "nodrums_sdr": 4.692586545171907,
+        "rest_sdr": -0.6789800644434872,
+        "elapsed": 33.0597772000001,
+        "providers": [
+          "CPU",
+          "CPU"
+        ]
+      },
+      {
+        "track": "Timboz - Pony",
+        "bass_sdr": 2.5897208542926404,
+        "drums_sdr": 5.148169455032384,
+        "nobass_sdr": 14.89381804931266,
+        "bass_bleed_db": -8.226576208651823,
+        "nodrums_sdr": 11.29570572921024,
+        "rest_sdr": 10.453356329651127,
+        "elapsed": 33.54159100000015,
+        "providers": [
+          "CPU",
+          "CPU"
+        ]
+      }
+    ]
+  },
+  "ens_bsr75_htd25": {
+    "bass_sdr_med": 10.781298709319083,
+    "drums_sdr_med": 9.719504044368712,
+    "nobass_sdr_med": 17.225403313041554,
+    "bass_bleed_db_med": -18.90251214111862,
+    "nodrums_sdr_med": 14.59769406897204,
+    "rest_sdr_med": 12.309068779996942,
+    "avg_sec_per_seg": 52.503005849999965,
+    "rtf": 1.7501001949999988,
+    "peak_rss_mb": 1385.19140625,
+    "providers": [
+      "DirectML",
+      "CPU"
+    ],
+    "tracks": [
+      {
+        "track": "Al James - Schoolboy Facination",
+        "bass_sdr": 13.608136365558128,
+        "drums_sdr": 8.701456379610534,
+        "nobass_sdr": 19.269183215153745,
+        "bass_bleed_db": -22.860122176682225,
+        "nodrums_sdr": 16.889004602509022,
+        "rest_sdr": 14.479711398450412,
+        "elapsed": 52.656639299999824,
+        "providers": [
+          "DirectML",
+          "CPU"
+        ]
+      },
+      {
+        "track": "AM Contra - Heart Peripheral",
+        "bass_sdr": 0.020180081160644497,
+        "drums_sdr": 12.080970015233524,
+        "nobass_sdr": 7.3441341560960645,
+        "bass_bleed_db": -17.252472540872347,
+        "nodrums_sdr": 12.179548616027137,
+        "rest_sdr": 3.72654317926028,
+        "elapsed": 52.37842839999985,
+        "providers": [
+          "DirectML",
+          "CPU"
+        ]
+      },
+      {
+        "track": "Ben Carrigan - We'll Talk About It All Tonight",
+        "bass_sdr": 14.569339220137653,
+        "drums_sdr": 11.171912910039083,
+        "nobass_sdr": 17.8871225990019,
+        "bass_bleed_db": -27.03149723721333,
+        "nodrums_sdr": 14.199477823352664,
+        "rest_sdr": 10.889233098095414,
+        "elapsed": 52.4187966999998,
+        "providers": [
+          "DirectML",
+          "CPU"
+        ]
+      },
+      {
+        "track": "Bobby Nobody - Stitch Up",
+        "bass_sdr": 13.434682104657355,
+        "drums_sdr": 9.284746166312125,
+        "nobass_sdr": 15.951047648105316,
+        "bass_bleed_db": -25.63320259998453,
+        "nodrums_sdr": 19.00316151893884,
+        "rest_sdr": 13.391419373911633,
+        "elapsed": 52.1593498000002,
+        "providers": [
+          "DirectML",
+          "CPU"
+        ]
+      },
+      {
+        "track": "Carlos Gonzalez - A Place For Us",
+        "bass_sdr": 10.121467961396744,
+        "drums_sdr": 10.1542619224253,
+        "nobass_sdr": 19.85013171213343,
+        "bass_bleed_db": -20.552551741364894,
+        "nodrums_sdr": 14.995910314591413,
+        "rest_sdr": 15.715115592267733,
+        "elapsed": 52.40324699999974,
+        "providers": [
+          "DirectML",
+          "CPU"
+        ]
+      },
+      {
+        "track": "Lyndsey Ollard - Catching Up",
+        "bass_sdr": 11.441129457241422,
+        "drums_sdr": 12.051000329101731,
+        "nobass_sdr": 22.99317332018328,
+        "bass_bleed_db": -13.430372334492374,
+        "nodrums_sdr": 18.520476231130335,
+        "rest_sdr": 17.89871066583303,
+        "elapsed": 52.593988999999965,
+        "providers": [
+          "DirectML",
+          "CPU"
+        ]
+      },
+      {
+        "track": "PR - Oh No",
+        "bass_sdr": 4.745783390622673,
+        "drums_sdr": 8.41766516968044,
+        "nobass_sdr": 9.248689655015237,
+        "bass_bleed_db": -6.9017280753818,
+        "nodrums_sdr": 5.459352128979303,
+        "rest_sdr": 3.124371277628552,
+        "elapsed": 52.55382580000014,
+        "providers": [
+          "DirectML",
+          "CPU"
+        ]
+      },
+      {
+        "track": "Timboz - Pony",
+        "bass_sdr": 4.259586831504153,
+        "drums_sdr": 6.232839917197765,
+        "nobass_sdr": 16.563684027081212,
+        "bass_bleed_db": -7.736893472785393,
+        "nodrums_sdr": 12.38037619001772,
+        "rest_sdr": 11.22671818608225,
+        "elapsed": 52.859770800000206,
+        "providers": [
+          "DirectML",
+          "CPU"
+        ]
+      }
+    ]
+  },
+  "ens_bsr50_htd50": {
+    "bass_sdr_med": 10.457947297631037,
+    "drums_sdr_med": 9.645245699992225,
+    "nobass_sdr_med": 17.186634420743925,
+    "bass_bleed_db_med": -17.88045040036325,
+    "nodrums_sdr_med": 14.553205955979323,
+    "rest_sdr_med": 12.113662212911267,
+    "avg_sec_per_seg": 27.274015574999964,
+    "rtf": 0.9091338524999988,
+    "peak_rss_mb": 1162.7734375,
+    "providers": [
+      "DirectML",
+      "CPU"
+    ],
+    "tracks": [
+      {
+        "track": "Al James - Schoolboy Facination",
+        "bass_sdr": 13.55428431255821,
+        "drums_sdr": 8.570964132824226,
+        "nobass_sdr": 19.21533116353568,
+        "bass_bleed_db": -23.0610912723456,
+        "nodrums_sdr": 16.758512356698162,
+        "rest_sdr": 14.286495922344741,
+        "elapsed": 27.69020760000012,
+        "providers": [
+          "DirectML",
+          "CPU"
+        ]
+      },
+      {
+        "track": "AM Contra - Heart Peripheral",
+        "bass_sdr": 0.12958962053100007,
+        "drums_sdr": 12.019419172000498,
+        "nobass_sdr": 7.453543695824329,
+        "bass_bleed_db": -15.65079596122157,
+        "nodrums_sdr": 12.11799777334485,
+        "rest_sdr": 3.7666634060080044,
+        "elapsed": 27.54001479999988,
+        "providers": [
+          "DirectML",
+          "CPU"
+        ]
+      },
+      {
+        "track": "Ben Carrigan - We'll Talk About It All Tonight",
+        "bass_sdr": 14.847535105571772,
+        "drums_sdr": 11.123258394001612,
+        "nobass_sdr": 18.165318486861025,
+        "bass_bleed_db": -27.88249505873285,
+        "nodrums_sdr": 14.150823307908613,
+        "rest_sdr": 10.8434282898589,
+        "elapsed": 27.501468999999815,
+        "providers": [
+          "DirectML",
+          "CPU"
+        ]
+      },
+      {
+        "track": "Bobby Nobody - Stitch Up",
+        "bass_sdr": 13.207223189982706,
+        "drums_sdr": 9.176551190502648,
+        "nobass_sdr": 15.723588734214404,
+        "bass_bleed_db": -26.208555363807193,
+        "nodrums_sdr": 18.894966542105543,
+        "rest_sdr": 13.159233025094473,
+        "elapsed": 27.526986399999714,
+        "providers": [
+          "DirectML",
+          "CPU"
+        ]
+      },
+      {
+        "track": "Carlos Gonzalez - A Place For Us",
+        "bass_sdr": 9.94641001081628,
+        "drums_sdr": 10.113940209481802,
+        "nobass_sdr": 19.67507376279722,
+        "bass_bleed_db": -20.11010483950493,
+        "nodrums_sdr": 14.955588604050034,
+        "rest_sdr": 15.35125435943405,
+        "elapsed": 27.13398330000018,
+        "providers": [
+          "DirectML",
+          "CPU"
+        ]
+      },
+      {
+        "track": "Lyndsey Ollard - Catching Up",
+        "bass_sdr": 10.969484584445794,
+        "drums_sdr": 12.028675647262418,
+        "nobass_sdr": 22.52152844712223,
+        "bass_bleed_db": -14.361102870602437,
+        "nodrums_sdr": 18.4981515487083,
+        "rest_sdr": 17.70203724962615,
+        "elapsed": 27.416413699999794,
+        "providers": [
+          "DirectML",
+          "CPU"
+        ]
+      },
+      {
+        "track": "PR - Oh No",
+        "bass_sdr": 3.82673832283321,
+        "drums_sdr": 8.434778351641862,
+        "nobass_sdr": 8.329644587955304,
+        "bass_bleed_db": -5.20565330496863,
+        "nodrums_sdr": 5.4764653108199735,
+        "rest_sdr": 2.207893882588714,
+        "elapsed": 26.686298500000248,
+        "providers": [
+          "DirectML",
+          "CPU"
+        ]
+      },
+      {
+        "track": "Timboz - Pony",
+        "bass_sdr": 3.9038531599246347,
+        "drums_sdr": 6.1347136600453265,
+        "nobass_sdr": 16.207950354626824,
+        "bass_bleed_db": -7.9208886706562245,
+        "nodrums_sdr": 12.282249933573954,
+        "rest_sdr": 11.068091400728061,
+        "elapsed": 26.69675129999996,
+        "providers": [
+          "DirectML",
+          "CPU"
+        ]
+      }
+    ]
+  },
+  "ens_bsr_htd_drums75_25": {
+    "bass_sdr_med": 10.700572895604441,
+    "drums_sdr_med": 9.647929530709424,
+    "nobass_sdr_med": 17.10418652140482,
+    "bass_bleed_db_med": -19.29587468873428,
+    "nodrums_sdr_med": 14.609435075918892,
+    "rest_sdr_med": 12.253295973289918,
+    "avg_sec_per_seg": 41.710120762500026,
+    "rtf": 1.3903373587500008,
+    "peak_rss_mb": 1176.71484375,
+    "providers": [
+      "DirectML",
+      "CPU",
+      "CPU"
+    ],
+    "tracks": [
+      {
+        "track": "Al James - Schoolboy Facination",
+        "bass_sdr": 13.56607308859865,
+        "drums_sdr": 8.53255330229646,
+        "nobass_sdr": 19.2271199362153,
+        "bass_bleed_db": -22.95736712800143,
+        "nodrums_sdr": 16.72010152591136,
+        "rest_sdr": 14.290403402713409,
+        "elapsed": 42.09520879999991,
+        "providers": [
+          "DirectML",
+          "CPU",
+          "CPU"
+        ]
+      },
+      {
+        "track": "AM Contra - Heart Peripheral",
+        "bass_sdr": -0.003040971433451993,
+        "drums_sdr": 11.924707878036855,
+        "nobass_sdr": 7.320913103787153,
+        "bass_bleed_db": -18.08339258166525,
+        "nodrums_sdr": 12.02328647840898,
+        "rest_sdr": 3.6864838350948648,
+        "elapsed": 42.057837800000016,
+        "providers": [
+          "DirectML",
+          "CPU",
+          "CPU"
+        ]
+      },
+      {
+        "track": "Ben Carrigan - We'll Talk About It All Tonight",
+        "bass_sdr": 14.422603151509822,
+        "drums_sdr": 11.200339470158651,
+        "nobass_sdr": 17.740386535245772,
+        "bass_bleed_db": -26.94292680031773,
+        "nodrums_sdr": 14.2279043845085,
+        "rest_sdr": 10.807310578645573,
+        "elapsed": 42.03565500000013,
+        "providers": [
+          "DirectML",
+          "CPU",
+          "CPU"
+        ]
+      },
+      {
+        "track": "Bobby Nobody - Stitch Up",
+        "bass_sdr": 13.271926483324794,
+        "drums_sdr": 9.146541687488009,
+        "nobass_sdr": 15.788292026138425,
+        "bass_bleed_db": -25.343154356351427,
+        "nodrums_sdr": 18.864957038089692,
+        "rest_sdr": 13.224607653805663,
+        "elapsed": 42.3600048000003,
+        "providers": [
+          "DirectML",
+          "CPU",
+          "CPU"
+        ]
+      },
+      {
+        "track": "Carlos Gonzalez - A Place For Us",
+        "bass_sdr": 10.132998992890093,
+        "drums_sdr": 10.14931737393084,
+        "nobass_sdr": 19.86166274473017,
+        "bass_bleed_db": -20.508356795803312,
+        "nodrums_sdr": 14.990965767329286,
+        "rest_sdr": 15.620713041885777,
+        "elapsed": 41.290441499999815,
+        "providers": [
+          "DirectML",
+          "CPU",
+          "CPU"
+        ]
+      },
+      {
+        "track": "Lyndsey Ollard - Catching Up",
+        "bass_sdr": 11.268146798318792,
+        "drums_sdr": 12.077573798041303,
+        "nobass_sdr": 22.820190659771495,
+        "bass_bleed_db": -13.378108915811458,
+        "nodrums_sdr": 18.547049702575244,
+        "rest_sdr": 18.03075393618425,
+        "elapsed": 41.14232889999994,
+        "providers": [
+          "DirectML",
+          "CPU",
+          "CPU"
+        ]
+      },
+      {
+        "track": "PR - Oh No",
+        "bass_sdr": 4.792995418402375,
+        "drums_sdr": 8.359201297019137,
+        "nobass_sdr": 9.295901683598327,
+        "bass_bleed_db": -7.219057896034361,
+        "nodrums_sdr": 5.400888256434814,
+        "rest_sdr": 2.985771706092764,
+        "elapsed": 41.38221340000018,
+        "providers": [
+          "DirectML",
+          "CPU",
+          "CPU"
+        ]
+      },
+      {
+        "track": "Timboz - Pony",
+        "bass_sdr": 4.163889312721572,
+        "drums_sdr": 6.214076066574012,
+        "nobass_sdr": 16.46798650756387,
+        "bass_bleed_db": -7.771986818801917,
+        "nodrums_sdr": 12.36161234007688,
+        "rest_sdr": 11.281984292774172,
+        "elapsed": 41.31727589999991,
+        "providers": [
+          "DirectML",
+          "CPU",
+          "CPU"
+        ]
+      }
+    ]
+  }
+}

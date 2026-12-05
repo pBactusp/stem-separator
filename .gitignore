@@ -1,0 +1,14 @@
+.venv/
+dev/
+models/*.onnx
+models/*.data
+cache/
+output/
+tmp/
+tools/windows/
+tools/linux/
+dist/
+wheels/
+__pycache__/
+*.pyc
+benchmarks/results/*.wav
